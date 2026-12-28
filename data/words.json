@@ -133,7 +133,7 @@
       "trigger_confirmed": true
     },
     {
-      "word": "共享账号/拼车",
+      "word": "共享账号",
       "category": "境外大模型账号与服务",
       "level": "P0",
       "status": "平台治理禁售",
@@ -143,7 +143,7 @@
       "trigger_confirmed": true
     },
     {
-      "word": "代注册/代问答/代生成",
+      "word": "拼车",
       "category": "境外大模型账号与服务",
       "level": "P0",
       "status": "平台治理禁售",
@@ -153,7 +153,37 @@
       "trigger_confirmed": true
     },
     {
-      "word": "API密钥/API Key",
+      "word": "代注册",
+      "category": "境外大模型账号与服务",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "代问答",
+      "category": "境外大模型账号与服务",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "代生成",
+      "category": "境外大模型账号与服务",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "API密钥",
       "category": "大模型接口密钥",
       "level": "P0",
       "status": "平台治理禁售",
@@ -163,7 +193,17 @@
       "trigger_confirmed": true
     },
     {
-      "word": "中转站/代理接口/镜像接口",
+      "word": "API Key",
+      "category": "大模型接口密钥",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "中转站",
       "category": "大模型接口中转服务",
       "level": "P0",
       "status": "平台治理禁售",
@@ -173,7 +213,37 @@
       "trigger_confirmed": true
     },
     {
-      "word": "Token额度/调用额度",
+      "word": "代理接口",
+      "category": "大模型接口中转服务",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "镜像接口",
+      "category": "大模型接口中转服务",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "Token额度",
+      "category": "大模型Token额度",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "调用额度",
       "category": "大模型Token额度",
       "level": "P0",
       "status": "平台治理禁售",
@@ -193,7 +263,17 @@
       "trigger_confirmed": true
     },
     {
-      "word": "去水印/去除AI标识",
+      "word": "去水印",
+      "category": "去除AI生成合成内容标识",
+      "level": "P0",
+      "status": "平台治理禁售",
+      "replacement": "无合规替代，勿上架（改名/谐音/暗语按实际交付认定）",
+      "source": "闲鱼2026-12-11《关于规范AI相关商品及服务的治理公告》（2026-12-28巡查核实）",
+      "last_verified": "2026-12-28",
+      "trigger_confirmed": true
+    },
+    {
+      "word": "去除AI标识",
       "category": "去除AI生成合成内容标识",
       "level": "P0",
       "status": "平台治理禁售",
