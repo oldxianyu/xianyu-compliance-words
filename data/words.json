@@ -1,13 +1,13 @@
 {
   "platform": "xianyu",
-  "version": "2026-12-27",
+  "version": "2026-12-28",
   "entries": [
     {
       "word": "微信",
       "category": "站外导流",
       "level": "P0",
       "status": "平台拦截",
-      "replacement": "聊天渠道",
+      "replacement": "本平台聊天内沟通",
       "source": "content-compliance-review 闲鱼词库",
       "last_verified": "2026-12-24",
       "trigger_confirmed": false
@@ -17,7 +17,7 @@
       "category": "境外软件",
       "level": "P0",
       "status": "平台拦截",
-      "replacement": "聊天渠道（不点名）",
+      "replacement": "本平台聊天内沟通（不点名）",
       "source": "2026-12-24 实战",
       "last_verified": "2026-12-24",
       "trigger_confirmed": false
@@ -47,7 +47,7 @@
       "category": "敏感表述",
       "level": "P0",
       "status": "平台拦截",
-      "replacement": "离线运行",
+      "replacement": "AI智能体工具安装配置",
       "source": "2026-12-24 实战下架",
       "last_verified": "2026-12-24",
       "trigger_confirmed": false
@@ -79,6 +79,46 @@
       "status": "抽检限流",
       "replacement": "长期可用（注明条件）",
       "source": "content-compliance-review 闲鱼词库",
+      "last_verified": "2026-12-24",
+      "trigger_confirmed": false
+    },
+    {
+      "word": "Hermes",
+      "category": "境外AI工具",
+      "level": "P0",
+      "status": "平台拦截",
+      "replacement": "AI智能体工具",
+      "source": "2026-12-24 实战下架",
+      "last_verified": "2026-12-24",
+      "trigger_confirmed": false
+    },
+    {
+      "word": "Cursor",
+      "category": "境外AI工具",
+      "level": "P0",
+      "status": "平台拦截",
+      "replacement": "AI编程工具",
+      "source": "2026-12-24 实战下架",
+      "last_verified": "2026-12-24",
+      "trigger_confirmed": false
+    },
+    {
+      "word": "Dify",
+      "category": "境外AI工具",
+      "level": "P0",
+      "status": "平台拦截",
+      "replacement": "AI工作流工具",
+      "source": "2026-12-24 实战下架",
+      "last_verified": "2026-12-24",
+      "trigger_confirmed": false
+    },
+    {
+      "word": "千问/DeepSeek本地部署",
+      "category": "本地部署组合表述",
+      "level": "P2",
+      "status": "抽检限流",
+      "replacement": "本地大模型部署",
+      "source": "2026-12-24 实战观察",
       "last_verified": "2026-12-24",
       "trigger_confirmed": false
     }
