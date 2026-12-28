@@ -10,9 +10,21 @@
 
 ## 目录
 
-- `data/words.json` 结构化词条（违禁词、等级、替代说法、存活状态、来源）
+- `data/words.json` 结构化词条（违禁词、等级、替代说法、存活状态、来源、最后核实日期 `last_verified`、触发原因是否证实 `trigger_confirmed`）
+- `scripts/check.py` 本地检测脚本（无第三方依赖）
+- `LICENSE` MIT 许可证
 - `docs/xianyu-ai-tools.md` 闲鱼 AI 工具类目实战清单
 - `CHANGELOG.md` 更新记录
+
+## 本地检测
+
+```bash
+python3 scripts/check.py "要检查的标题或详情"
+python3 scripts/check.py --file listing.txt
+cat listing.txt | python3 scripts/check.py -
+```
+
+命中时逐条输出等级、类别、存活状态、建议替代、最后核实日期和触发原因是否证实，并以退出码 1 结束；未命中退出码为 0。命中只是复核提示，不等于平台必然拦截；`trigger_confirmed` 为 `false` 表示尚无证据证明单个词条就是某次下架或限流的原因。
 
 ## 更新机制
 
